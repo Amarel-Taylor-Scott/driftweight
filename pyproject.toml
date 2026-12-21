@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "driftweight"
-version = "0.1.0"
+version = "0.2.0"
 description = "Recency/sample weighting for regime drift: learn how much to favor recent rows, then require held-out + magnitude-matched null validation. numpy-only."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -20,4 +20,7 @@ driftweight = "driftweight.cli:main"
 dev = ["pytest"]
 
 [tool.setuptools]
-packages = ["driftweight"]
+packages = ["driftweight", "driftweight.data"]
+
+[tool.setuptools.package-data]
+"driftweight.data" = ["*.json"]
