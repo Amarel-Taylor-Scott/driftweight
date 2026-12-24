@@ -1,0 +1,16 @@
+{"from": "github:Amarel-Taylor-Scott/driftweight", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/README.md#0-100-analog-epistemic-confidence-calibration--teleion-labs-org-brain", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/README.md#what-it-does", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/SKILL.md", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/config", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/config/analog_calibration_grid.json", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/config/analog_calibration_grid.json", "to": "github:Amarel-Taylor-Scott/driftweight/driftweight/data/analog_calibration_grid.json", "kind": "same_as", "strength": 100, "how": "the same bytes"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/driftweight", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/driftweight/__init__.py", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/driftweight/analog_calibration.py", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/driftweight/core.py", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/driftweight/data/analog_calibration_grid.json", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/driftweight/synth.py", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/driftweight/validate.py", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/driftweight/weights.py", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/driftweight/tests", "to": "github:Amarel-Taylor-Scott/driftweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
